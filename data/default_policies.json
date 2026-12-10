@@ -1,0 +1,8 @@
+[
+ {"label": "Torrent / P2P client", "category": "unwanted", "keywords": "qbittorrent, utorrent, bittorrent, transmission, deluge, vuze, frostwire, limewire"},
+ {"label": "Crypto miner", "category": "malware-like", "keywords": "xmrig, nicehash, minergate, phoenixminer, nbminer"},
+ {"label": "Hacking / credential tools", "category": "security-tool", "keywords": "mimikatz, metasploit, cain & abel, john the ripper, hashcat, nmap, burp suite, cobalt strike"},
+ {"label": "Unapproved remote access tool", "category": "remote-access", "keywords": "anydesk, teamviewer, ultraviewer, ammyy, supremo, rustdesk, logmein, remotepc"},
+ {"label": "Game-cheat / crack tools", "category": "unwanted", "keywords": "cheat engine, keygen, kmspico, activator, crack"},
+ {"label": "Free VPN / proxy apps", "category": "unwanted", "keywords": "hotspot shield, hola vpn, betternet, urban vpn, psiphon, ultrasurf"}
+]

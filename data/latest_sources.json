@@ -1,0 +1,16 @@
+{
+ "chrome":     {"type": "chrome"},
+ "firefox":    {"type": "endoflife", "slug": "firefox", "mode": "single"},
+ "git":        {"type": "endoflife", "slug": "git", "mode": "single"},
+ "notepadpp":  {"type": "endoflife", "slug": "notepad-plus-plus", "mode": "single"},
+ "7zip":       {"type": "github", "repo": "ip7z/7zip", "mode": "single"},
+ "vscode":     {"type": "github", "repo": "microsoft/vscode", "mode": "single"},
+ "libreoffice":{"type": "endoflife", "slug": "libreoffice", "mode": "cycle"},
+ "wireshark":  {"type": "endoflife", "slug": "wireshark", "mode": "cycle"},
+ "nodejs":     {"type": "endoflife", "slug": "nodejs", "mode": "cycle"},
+ "python":     {"type": "endoflife", "slug": "python", "mode": "cycle"},
+ "java":       {"type": "endoflife", "slug": "eclipse-temurin", "mode": "cycle"},
+ "openssl":    {"type": "endoflife", "slug": "openssl", "mode": "cycle"},
+ "virtualbox": {"type": "endoflife", "slug": "virtualbox", "mode": "cycle"},
+ "openvpn":    {"type": "endoflife", "slug": "openvpn", "mode": "cycle"}
+}

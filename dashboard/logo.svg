@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254"><defs><radialGradient id="g" cx="62%" cy="22%" r="95%"><stop offset="0" stop-color="#d10c0f"/><stop offset=".55" stop-color="#b00508"/><stop offset="1" stop-color="#740002"/></radialGradient></defs><circle cx="627" cy="627" r="622" fill="url(#g)"/>
+<g transform="translate(14 0)"><g fill="#fff">
+<path d="M198 287H288L442 565L381 685Z"/><path d="M400 287H495L643 565L584 685Z"/><path d="M573 289H690L652 452L648 355Z"/>
+</g>
+<g fill="none" stroke="#fff" stroke-linecap="round">
+<circle cx="838" cy="560" r="124" stroke-width="35"/><path d="M936 662L1030 766" stroke-width="38"/>
+<path d="M778 562L822 606L904 515" stroke-width="38" stroke-linejoin="round"/>
+</g></g>
+<text x="627" y="888" font-family="Montserrat,'Avenir Next',Avenir,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" fill="#fff" font-size="86" font-weight="700" textLength="880" lengthAdjust="spacingAndGlyphs">WORKMATE CHECK</text>
+<path d="M214 944H300M954 944H1040" stroke="#ff3b3b" stroke-width="6"/>
+<text x="627" y="960" font-family="Montserrat,'Avenir Next',Avenir,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" fill="#fff" font-size="43" font-weight="500" textLength="590" lengthAdjust="spacing">SECURITY THAT CHECKS</text></svg>

@@ -1,0 +1,469 @@
+{
+ "_note": "Curated SEED dataset (well-known public CVEs) so the platform works offline. Scores/ranges are best-effort summaries - run server/ingest_nvd.py to pull authoritative data from NVD and always verify before acting.",
+ "products": [
+  {
+   "id": "chrome",
+   "vendor": "google",
+   "product": "chrome",
+   "cpe": "cpe:2.3:a:google:chrome",
+   "aliases": [
+    "^google chrome"
+   ]
+  },
+  {
+   "id": "firefox",
+   "vendor": "mozilla",
+   "product": "firefox",
+   "cpe": "cpe:2.3:a:mozilla:firefox",
+   "aliases": [
+    "^mozilla firefox"
+   ]
+  },
+  {
+   "id": "7zip",
+   "vendor": "7-zip",
+   "product": "7-zip",
+   "cpe": "cpe:2.3:a:7-zip:7-zip",
+   "aliases": [
+    "^7-zip"
+   ]
+  },
+  {
+   "id": "winrar",
+   "vendor": "rarlab",
+   "product": "winrar",
+   "cpe": "cpe:2.3:a:rarlab:winrar",
+   "aliases": [
+    "^winrar"
+   ]
+  },
+  {
+   "id": "vlc",
+   "vendor": "videolan",
+   "product": "vlc_media_player",
+   "cpe": "cpe:2.3:a:videolan:vlc_media_player",
+   "aliases": [
+    "vlc media player",
+    "^vlc$"
+   ]
+  },
+  {
+   "id": "acrobat",
+   "vendor": "adobe",
+   "product": "acrobat_reader",
+   "cpe": "cpe:2.3:a:adobe:acrobat_reader",
+   "aliases": [
+    "^adobe (acrobat|reader)"
+   ]
+  },
+  {
+   "id": "putty",
+   "vendor": "putty",
+   "product": "putty",
+   "cpe": "cpe:2.3:a:putty:putty",
+   "aliases": [
+    "^putty"
+   ]
+  },
+  {
+   "id": "git",
+   "vendor": "git-scm",
+   "product": "git",
+   "cpe": "cpe:2.3:a:git-scm:git",
+   "aliases": [
+    "^git( |$)",
+    "^git version"
+   ]
+  },
+  {
+   "id": "zoom",
+   "vendor": "zoom",
+   "product": "zoom",
+   "cpe": "cpe:2.3:a:zoom:zoom",
+   "aliases": [
+    "^zoom( |$|\\()",
+    "^zoom\\.us"
+   ]
+  },
+  {
+   "id": "java",
+   "vendor": "oracle",
+   "product": "jdk",
+   "cpe": "cpe:2.3:a:oracle:jdk",
+   "aliases": [
+    "^java\\(tm\\)",
+    "^java \\d",
+    "^jdk",
+    "^jre",
+    "^oracle (jdk|java)",
+    "^openjdk",
+    "^eclipse temurin"
+   ]
+  },
+  {
+   "id": "openssl",
+   "vendor": "openssl",
+   "product": "openssl",
+   "cpe": "cpe:2.3:a:openssl:openssl",
+   "aliases": [
+    "^openssl"
+   ]
+  },
+  {
+   "id": "log4j",
+   "vendor": "apache",
+   "product": "log4j",
+   "cpe": "cpe:2.3:a:apache:log4j",
+   "aliases": [
+    "log4j"
+   ]
+  },
+  {
+   "id": "edge",
+   "vendor": "microsoft",
+   "product": "edge_chromium",
+   "cpe": "cpe:2.3:a:microsoft:edge_chromium",
+   "aliases": [
+    "^microsoft edge$"
+   ]
+  },
+  {
+   "id": "nodejs",
+   "vendor": "nodejs",
+   "product": "node.js",
+   "cpe": "cpe:2.3:a:nodejs:node.js",
+   "aliases": [
+    "^node\\.?js"
+   ]
+  },
+  {
+   "id": "python",
+   "vendor": "python",
+   "product": "python",
+   "cpe": "cpe:2.3:a:python:python",
+   "aliases": [
+    "^python \\d"
+   ]
+  },
+  {
+   "id": "thunderbird",
+   "vendor": "mozilla",
+   "product": "thunderbird",
+   "cpe": "cpe:2.3:a:mozilla:thunderbird",
+   "aliases": [
+    "^mozilla thunderbird"
+   ]
+  },
+  {
+   "id": "libreoffice",
+   "vendor": "libreoffice",
+   "product": "libreoffice",
+   "cpe": "cpe:2.3:a:libreoffice:libreoffice",
+   "aliases": [
+    "^libreoffice"
+   ]
+  },
+  {
+   "id": "wireshark",
+   "vendor": "wireshark",
+   "product": "wireshark",
+   "cpe": "cpe:2.3:a:wireshark:wireshark",
+   "aliases": [
+    "^wireshark"
+   ]
+  },
+  {
+   "id": "filezilla",
+   "vendor": "filezilla-project",
+   "product": "filezilla_client",
+   "cpe": "cpe:2.3:a:filezilla-project:filezilla_client",
+   "aliases": [
+    "^filezilla"
+   ]
+  },
+  {
+   "id": "winscp",
+   "vendor": "winscp",
+   "product": "winscp",
+   "cpe": "cpe:2.3:a:winscp:winscp",
+   "aliases": [
+    "^winscp"
+   ]
+  },
+  {
+   "id": "teamviewer",
+   "vendor": "teamviewer",
+   "product": "teamviewer",
+   "cpe": "cpe:2.3:a:teamviewer:teamviewer",
+   "aliases": [
+    "^teamviewer"
+   ]
+  },
+  {
+   "id": "anydesk",
+   "vendor": "anydesk",
+   "product": "anydesk",
+   "cpe": "cpe:2.3:a:anydesk:anydesk",
+   "aliases": [
+    "^anydesk"
+   ]
+  },
+  {
+   "id": "openvpn",
+   "vendor": "openvpn",
+   "product": "openvpn",
+   "cpe": "cpe:2.3:a:openvpn:openvpn",
+   "aliases": [
+    "^openvpn"
+   ]
+  },
+  {
+   "id": "virtualbox",
+   "vendor": "oracle",
+   "product": "vm_virtualbox",
+   "cpe": "cpe:2.3:a:oracle:vm_virtualbox",
+   "aliases": [
+    "virtualbox"
+   ]
+  },
+  {
+   "id": "vscode",
+   "vendor": "microsoft",
+   "product": "visual_studio_code",
+   "cpe": "cpe:2.3:a:microsoft:visual_studio_code",
+   "aliases": [
+    "^microsoft visual studio code",
+    "^visual studio code"
+   ]
+  },
+  {
+   "id": "docker",
+   "vendor": "docker",
+   "product": "desktop",
+   "cpe": "cpe:2.3:a:docker:desktop",
+   "aliases": [
+    "^docker desktop"
+   ]
+  },
+  {
+   "id": "foxit",
+   "vendor": "foxit",
+   "product": "pdf_reader",
+   "cpe": "cpe:2.3:a:foxit:pdf_reader",
+   "aliases": [
+    "^foxit (pdf )?reader"
+   ]
+  },
+  {
+   "id": "notepadpp",
+   "vendor": "notepad-plus-plus",
+   "product": "notepad\\+\\+",
+   "cpe": "cpe:2.3:a:notepad-plus-plus:notepad\\+\\+",
+   "aliases": [
+    "^notepad\\+\\+"
+   ]
+  }
+ ],
+ "cves": [
+  {
+   "id": "CVE-2021-44228",
+   "product": "log4j",
+   "summary": "Apache Log4j2 JNDI lookup remote code execution (Log4Shell).",
+   "cvss": 10.0,
+   "ranges": [
+    {
+     "start": "2.0",
+     "end_excl": "2.15.0"
+    }
+   ],
+   "fixed_in": "2.17.1",
+   "published": "2021-12-10",
+   "exploited": true
+  },
+  {
+   "id": "CVE-2023-4863",
+   "product": "chrome",
+   "summary": "Heap buffer overflow in libwebp, exploited in the wild.",
+   "cvss": 8.8,
+   "ranges": [
+    {
+     "end_excl": "116.0.5845.187"
+    }
+   ],
+   "fixed_in": "116.0.5845.187",
+   "published": "2023-09-12",
+   "exploited": true
+  },
+  {
+   "id": "CVE-2024-4671",
+   "product": "chrome",
+   "summary": "Use after free in Visuals, exploited in the wild.",
+   "cvss": 9.6,
+   "ranges": [
+    {
+     "end_excl": "124.0.6367.201"
+    }
+   ],
+   "fixed_in": "124.0.6367.201",
+   "published": "2024-05-10",
+   "exploited": true
+  },
+  {
+   "id": "CVE-2024-9680",
+   "product": "firefox",
+   "summary": "Use-after-free in Animation timelines, exploited in the wild.",
+   "cvss": 9.8,
+   "ranges": [
+    {
+     "end_excl": "131.0.2"
+    }
+   ],
+   "fixed_in": "131.0.2",
+   "published": "2024-10-09",
+   "exploited": true
+  },
+  {
+   "id": "CVE-2022-29072",
+   "product": "7zip",
+   "summary": "7-Zip help file (7-zip.chm) command execution via the Windows help viewer.",
+   "cvss": 7.8,
+   "ranges": [
+    {
+     "end_incl": "21.07"
+    }
+   ],
+   "fixed_in": "22.00",
+   "published": "2022-04-15"
+  },
+  {
+   "id": "CVE-2024-11477",
+   "product": "7zip",
+   "summary": "Zstandard decompression integer underflow leading to code execution.",
+   "cvss": 7.8,
+   "ranges": [
+    {
+     "end_excl": "24.07"
+    }
+   ],
+   "fixed_in": "24.07",
+   "published": "2024-11-21"
+  },
+  {
+   "id": "CVE-2023-38831",
+   "product": "winrar",
+   "summary": "Crafted ZIP archives can execute arbitrary code when a benign file is opened.",
+   "cvss": 7.8,
+   "ranges": [
+    {
+     "end_excl": "6.23"
+    }
+   ],
+   "fixed_in": "6.23",
+   "published": "2023-08-23",
+   "exploited": true
+  },
+  {
+   "id": "CVE-2019-13615",
+   "product": "vlc",
+   "summary": "Heap-based buffer over-read in the MKV demuxer.",
+   "cvss": 9.1,
+   "ranges": [
+    {
+     "end_incl": "3.0.7.1"
+    }
+   ],
+   "fixed_in": "3.0.8",
+   "published": "2019-07-16"
+  },
+  {
+   "id": "CVE-2023-21608",
+   "product": "acrobat",
+   "summary": "Use-after-free allowing code execution, exploited in the wild.",
+   "cvss": 7.8,
+   "ranges": [
+    {
+     "end_incl": "22.003.20282"
+    }
+   ],
+   "fixed_in": "22.003.20310",
+   "published": "2023-01-18",
+   "exploited": true
+  },
+  {
+   "id": "CVE-2024-31497",
+   "product": "putty",
+   "summary": "Biased ECDSA nonce generation with NIST P-521 keys allows private key recovery.",
+   "cvss": 5.9,
+   "ranges": [
+    {
+     "start": "0.68",
+     "end_excl": "0.81"
+    }
+   ],
+   "fixed_in": "0.81",
+   "published": "2024-04-15"
+  },
+  {
+   "id": "CVE-2024-32002",
+   "product": "git",
+   "summary": "Recursive clone with submodules and symlinks can execute attacker-controlled hooks.",
+   "cvss": 9.0,
+   "ranges": [
+    {
+     "end_excl": "2.45.1"
+    }
+   ],
+   "fixed_in": "2.45.1",
+   "published": "2024-05-14"
+  },
+  {
+   "id": "CVE-2024-24691",
+   "product": "zoom",
+   "summary": "Improper input validation in Zoom Desktop Client for Windows allows privilege escalation.",
+   "cvss": 9.6,
+   "ranges": [
+    {
+     "end_excl": "5.16.10"
+    }
+   ],
+   "fixed_in": "5.16.10",
+   "published": "2024-02-13"
+  },
+  {
+   "id": "CVE-2022-21449",
+   "product": "java",
+   "summary": "ECDSA signature verification bypass (Psychic Signatures) in Java 15-18.",
+   "cvss": 7.5,
+   "ranges": [
+    {
+     "start": "15.0",
+     "end_excl": "15.0.7"
+    },
+    {
+     "start": "17.0",
+     "end_excl": "17.0.3"
+    },
+    {
+     "start": "18.0",
+     "end_excl": "18.0.1"
+    }
+   ],
+   "fixed_in": "17.0.3",
+   "published": "2022-04-19"
+  },
+  {
+   "id": "CVE-2022-3602",
+   "product": "openssl",
+   "summary": "X.509 email address buffer overflow in name constraint checking.",
+   "cvss": 7.5,
+   "ranges": [
+    {
+     "start": "3.0.0",
+     "end_excl": "3.0.7"
+    }
+   ],
+   "fixed_in": "3.0.7",
+   "published": "2022-11-01"
+  }
+ ]
+}

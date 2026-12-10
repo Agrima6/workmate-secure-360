@@ -1,0 +1,6 @@
+data/vulnwatch.db
+data/vulnwatch.db-shm
+data/vulnwatch.db-wal
+agent/dist
+tests
+**/__pycache__

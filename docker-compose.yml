@@ -1,0 +1,14 @@
+services:
+  vulnwatch:
+    build: .
+    ports: ["8080:8080"]
+    volumes: ["vulnwatch-data:/data"]
+    environment:
+      BASE_URL: "https://vulnwatch.example.com"   # public URL used in invite links
+      # SMTP_HOST: smtp.example.com
+      # SMTP_USER: ...
+      # SMTP_PASS: ...
+      # SMTP_FROM: it@example.com
+    restart: unless-stopped
+volumes:
+  vulnwatch-data:

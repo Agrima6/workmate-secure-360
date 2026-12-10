@@ -1,0 +1,5 @@
+data/*.db*
+agent/dist
+tests
+**/__pycache__
+.git
